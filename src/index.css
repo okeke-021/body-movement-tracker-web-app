@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: #3b82f6;
+    --color-secondary: #10b981;
+    --color-accent: #8b5cf6;
+    --color-background: #f3f4f6;
+    --color-surface: #ffffff;
+    --color-text: #1f2937;
+    --color-text-secondary: #6b7280;
+    --color-border: #e5e7eb;
+    --color-error: #ef4444;
+    --color-warning: #f59e0b;
+    --color-success: #10b981;
+    --color-info: #3b82f6;
+  }
+
+  * {
+    @apply box-border m-0 p-0;
+  }
+
+  body {
+    @apply bg-color-background text-color-text font-sans antialiased;
+    min-height: 100vh;
+  }
+
+  #root {
+    @apply min-h-screen flex flex-col;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-md font-medium transition-colors duration-200;
+  }
+
+  .btn-primary {
+    @apply bg-color-primary text-white hover:bg-blue-700;
+  }
+
+  .btn-secondary {
+    @apply bg-color-secondary text-white hover:bg-green-700;
+  }
+
+  .btn-outline {
+    @apply border border-color-border text-color-text hover:bg-color-surface;
+  }
+
+  .card {
+    @apply bg-color-surface rounded-lg shadow-md overflow-hidden;
+  }
+
+  .card-header {
+    @apply px-6 py-4 border-b border-color-border;
+  }
+
+  .card-body {
+    @apply p-6;
+  }
+
+  .skeleton {
+    @apply bg-gray-200 animate-pulse;
+  }
+
+  .skeleton-text {
+    @apply h-4 rounded w-3/4 mb-2;
+  }
+
+  .skeleton-avatar {
+    @apply h-12 w-12 rounded-full mb-4;
+  }
+
+  .skeleton-title {
+    @apply h-6 rounded w-1/2 mb-4;
+  }
+
+  .skeleton-paragraph {
+    @apply h-4 rounded w-full mb-2;
+  }
+
+  .skeleton-button {
+    @apply h-10 rounded w-24;
+  }
+}
